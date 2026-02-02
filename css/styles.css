@@ -1,0 +1,13 @@
+/* Minimal styles: header visibility and form error messages */
+#header.d-none {
+  display: none;
+}
+
+#header:not(.d-none) {
+  display: flex;
+}
+
+.invalid-feedback-custom {
+  font-size: 0.875em;
+  color: #dc3545;
+}

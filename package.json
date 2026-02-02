@@ -1,0 +1,12 @@
+{
+  "name": "sistema-gestion-eventos",
+  "version": "1.0.0",
+  "description": "SPA de gestión de eventos con roles admin y visitante",
+  "scripts": {
+    "server": "json-server --watch db.json --port 3000",
+    "start": "npx serve . -p 8080"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}

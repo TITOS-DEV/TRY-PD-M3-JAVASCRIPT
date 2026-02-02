@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@eventos.com",
+      "password": "admin123",
+      "name": "Administrador",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "email": "visitante@eventos.com",
+      "password": "visitante123",
+      "name": "Visitante Demo",
+      "role": "visitante"
+    },
+    {
+      "id": 3,
+      "name": "Estefany Garces",
+      "email": "cdbt3980@gmail.com",
+      "password": "123456",
+      "role": "visitante"
+    }
+  ],
+  "events": [
+    {
+      "id": 2,
+      "title": "Workshop C#",
+      "description": "Taller práctico de JavaScript moderno.",
+      "date": "2026-07-07",
+      "time": "14:00",
+      "location": "Sala de Formación",
+      "capacity": 30,
+      "createdBy": 1
+    },
+    {
+      "title": "WhorkShop",
+      "description": "C# Avanzado para Riwi",
+      "date": "2026-02-03",
+      "time": "19:13",
+      "location": "Sala de Formación",
+      "capacity": 30,
+      "createdBy": 1,
+      "id": 3
+    }
+  ]
+}
